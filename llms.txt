@@ -9,6 +9,15 @@
 - Business and relocation support in Georgia: https://alexberik.github.io/magic_studio/business/
 - Vehicle selection and logistics: https://alexberik.github.io/magic_studio/auto/
 
+## Projects
+- Projects portfolio: https://alexberik.github.io/magic_studio/projects/
+- TRUCK STOP: https://alexberik.github.io/truckstop/ — public multilingual truck-accessories store with WhatsApp ordering.
+- Catalyst Radar: https://alexberik.github.io/catalyst-radar/ — public research/demo platform for crypto and equities signals; scores are heuristic, not calibrated forecasts.
+- JobHunterAI — internal Telegram job-search agent project; no public demo link is listed.
+- SellAI — internal Telegram marketplace assistant MVP; no public demo link is listed.
+- Media Farm OS — internal content-automation architecture and workflows; end-to-end runtime validation remains in progress.
+- J.A.R.V.I.S. — hybrid personal AI OS in development; not presented as a completed public product.
+
 ## Contact
 - Telegram: https://t.me/alex_berik (@alex_berik)
 - Email: alexberik@gmail.com
