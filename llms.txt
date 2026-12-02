@@ -16,12 +16,10 @@
 - JobHunterAI — internal Telegram job-search agent project; no public demo link is listed.
 - SellAI — internal Telegram marketplace assistant MVP; no public demo link is listed.
 - Media Farm OS — internal content-automation architecture and workflows; end-to-end runtime validation remains in progress.
-- J.A.R.V.I.S. — hybrid personal AI OS in development; not presented as a completed public product.
 
 ## Contact
 - Telegram: https://t.me/alex_berik (@alex_berik)
 - Email: alexberik@gmail.com
-- WhatsApp: https://wa.me/380631557577
 - Location: Tbilisi, Georgia; remote inquiries accepted.
 - Languages: Russian and English.
 
